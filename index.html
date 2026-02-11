@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MediTrack – Live Detection</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AI LIBS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.14.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<div class="top-bar">
+  <h2>🧠 MediTrack – Live Detection</h2>
+
+  <div class="top-controls">
+    <label>📍 Location</label>
+    <select id="location" class="big-select">
+      <option>ICU</option>
+      <option>Operation Theatre</option>
+      <option>Ward</option>
+    </select>
+
+    <button class="big-btn" onclick="startCamera()">🎥 Start Camera</button>
+  </div>
+</div>
+
+<!-- ===== MAIN SPLIT ===== -->
+<div class="main-split">
+
+  <!-- ===== CAMERA ===== -->
+  <div class="camera-section">
+    <h3>📷 Live Camera</h3>
+
+    <div class="camera-frame">
+      <div id="webcam-container" class="webcam-fill">
+        Camera not started
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== RIGHT PANEL ===== -->
+  <div class="control-section">
+
+    <div class="card">
+      <h3>🛠 Detected Tool</h3>
+      <p><b>Name:</b> <span id="equipment">---</span></p>
+      <p><b>Location:</b> <span id="loc">---</span></p>
+      <p><b>Status:</b> <span id="status">---</span></p>
+
+      <div class="btn-row">
+        <button class="btn-start" onclick="markInUse()">▶ START</button>
+        <button class="btn-finish" onclick="markFinish()">■ FINISH</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🧼 Sterilization</h3>
+      <div class="inline">
+        <input id="sterDays" type="number" placeholder="Days">
+        <input id="sterHours" type="number" placeholder="Hours">
+        <button class="btn-ster" onclick="sterilizeTool()">Sterilize</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🔍 Search Tool</h3>
+      <div class="inline">
+        <input id="searchTool" placeholder="SCISSORS / KNIFE">
+        <button onclick="searchTool()">Search</button>
+      </div>
+      <div id="searchResult" class="result"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

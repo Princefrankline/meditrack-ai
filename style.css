@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f8ff;
+}
+
+/* ================= TOP BAR ================= */
+.top-bar {
+  background: linear-gradient(135deg, #1e6cff, #3b82f6);
+  color: white;
+  padding: 24px 36px; /* 🔥 more height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-bar h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* ===== BIG CONTROLS ===== */
+.top-controls {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.top-controls label {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* 🔥 EXTRA BIG location dropdown */
+.big-select {
+  padding: 16px 22px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  min-width: 180px;
+}
+
+/* 🔥 EXTRA BIG start camera button */
+.big-btn {
+  padding: 16px 26px;
+  font-size: 18px;
+  border-radius: 14px;
+  border: none;
+  background: white;
+  color: #1e6cff;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: all 0.25s ease;
+}
+
+.big-btn:hover {
+  transform: scale(1.08);
+}
+
+/* ================= MAIN SPLIT ================= */
+/* 🔥 WIDTH REDUCED MORE */
+.main-split {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  gap: 30px;
+  padding: 30px;
+}
+
+/* ================= CAMERA ================= */
+.camera-section {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 16px 34px rgba(0,0,0,0.14);
+}
+
+.camera-section h3 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+/* 🔥 HEIGHT INCREASED MORE */
+.camera-frame {
+  margin-top: 18px;
+  height: 750px; /* 🔥 BIGGER HEIGHT */
+  border-radius: 22px;
+  background: linear-gradient(145deg, #eaf1ff, #dbe7ff);
+  border: 4px solid #3b82f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* webcam wrapper */
+.webcam-fill {
+  width: 100%;
+  height: 100%;
+}
+
+/* 🔥 FORCE CANVAS FULL */
+#webcam-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+/* ================= RIGHT PANEL ================= */
+.control-section {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+/* ================= INPUTS ================= */
+.inline {
+  display: flex;
+  gap: 14px;
+}
+
+.inline input {
+  flex: 1;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* ================= BUTTONS ================= */
+.btn-row {
+  margin-top: 16px;
+  display: flex;
+  gap: 14px;
+}
+
+.btn-start {
+  background: #2563eb;
+  color: white;
+  padding: 16px;
+  border-radius: 14px;
+  border: none;
+  flex: 1;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.btn-finish {
+  background: #16a34a;
+  color: white;
+  padding: 16px;
+  border-radius: 14px;
+  border: none;
+  flex: 1;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.btn-ster {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ================= SEARCH RESULT ================= */
+.result {
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 16px;
+}
